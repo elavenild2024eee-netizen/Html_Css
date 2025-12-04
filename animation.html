@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     @keyframes Polam_Right{
+        from
+        {
+        transform: translateX(0)            
+        }
+        to
+        {
+        transform: translateX(300px)            
+        }
+        }
+         @keyframes Polam_straight{
+        30%
+        {
+        height: 600px;
+            width: 200px;     
+        }
+        80%
+        {
+         height: 200px;
+            width: 600px;              
+        }
+    }
+     @keyframes rotate{
+        0%
+        { 
+         transform: rotate(0deg);  
+         font-size: 100px;
+          
+        }
+        100%
+        {
+         transform: rotate(360deg);  
+         font-size: 200px;            
+        }
+    }
+    
+        .Box5{
+          background-color: rgb(0, 21, 182);
+            height: 200px;
+            width: 300px;
+            animation-name:Polam_straight;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;            
+        }
+        .Box6{
+          background-color: rgb(97, 0, 0);
+            height: 200px;
+            width: 300px;
+            animation-name:Polam_Right;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;            
+        }
+        .Box4{
+          background-color: rgb(255, 255, 255);
+            height: 300px;
+            width: 300px;
+            margin-left: 500px;
+            animation: rotate 1s infinite;           
+        }
+    </style>
+</head>
+<body>
+    <div class="Box4">🫵</div>
+    <div class="Box5">  </div>
+    <div class="Box6">  </div>
+</body>
+</html>

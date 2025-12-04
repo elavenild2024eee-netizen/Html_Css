@@ -1,0 +1,24 @@
+
+        .Box1{
+            background-color: rgb(115, 0, 255);
+            height: 200px;
+            width: 300px;
+            position: relative;
+            left: 50px;
+            top : 50px;
+            z-index: 0;
+        }
+        .Box2{
+            background-color: rgb(72, 227, 255);
+            height: 200px;
+            width: 300px;
+            position: relative;
+            z-index: 1;
+        }
+        .Box3{
+            background-color: rgb(40, 75, 29);
+            height: 200px;
+            width: 300px;
+            position: relative;
+        }
+       

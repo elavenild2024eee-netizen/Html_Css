@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox Cards</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            padding: 30px;
+        }
+
+        .title {
+            text-align: left;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: left;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: left;
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 30px;
+        }
+
+        .card h2 {
+            margin: 15px 0;
+        }
+
+        .card p {
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .card button {
+            padding: 10px 20px;
+            border: none;
+            background: #0eb237;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .card button:hover {
+            background: #09cb19;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="title">Flexbox Card Layout</h1>
+
+    <div class="card-container">
+
+        <div class="card">
+        
+            <h2>Card 1</h2>
+            <p>This is a description for the first card using Flexbox.</p>
+            <img src="BEH.png">
+            <button>view</button>
+        </div>
+
+        <div class="card">
+            
+            <h2>Card 2</h2>
+            <img src="BEH.png">
+            <p>This card also adapts to screen sizes thanks to flexbox.</p>
+            <button>view</button>
+        </div>
+
+        <div class="card">
+            
+            <h2>Card 3</h2>
+            <img src="BEH.png">
+            <p>Flexbox makes aligning cards very easy and responsive.</p>
+            <button>view</button>
+        </div>
+
+    </div>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/4UK9hS5F0pQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+</body>
+</html>
